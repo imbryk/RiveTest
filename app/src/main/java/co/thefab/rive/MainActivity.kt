@@ -50,7 +50,7 @@ class MainActivity : AppCompatActivity() {
     private fun setupRive(view: RiveAnimationView) {
         view.doOnAttach {
             val vm = view.controller.stateMachines.first().viewModelInstance!!
-            vm.getNumberProperty("stars count").value = counter.toFloat()
+            vm.getNumberProperty(PROPERTY_NAME).value = counter.toFloat()
             viewModels.add(vm)
         }
         rives.add(view)
@@ -87,7 +87,7 @@ class MainActivity : AppCompatActivity() {
 
     private fun updateRivesCounter() {
         viewModels.forEach { vm ->
-            vm.getNumberProperty("stars count").value = counter.toFloat()
+            vm.getNumberProperty(PROPERTY_NAME).value = counter.toFloat()
         }
 //        rives.forEach { it.play() } // this forces "refresh of the binding"
     }
@@ -104,5 +104,6 @@ class MainActivity : AppCompatActivity() {
     companion object {
         const val PREFS_NAME = "counter_prefs"
         const val COUNTER_KEY = "counter"
+        const val PROPERTY_NAME = "stars count"
     }
 }
