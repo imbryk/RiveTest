@@ -27,15 +27,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun setupRives() {
-        binding.riveXmlAnimated.setRiveResource(
-            R.raw.vm_update_test,
-            autoBind = true
-        )
         setupRive(binding.riveXmlAnimated)
-        binding.riveXmlNoAnim.setRiveResource(
-            R.raw.vm_update_test_no_anim,
-            autoBind = true
-        )
         setupRive(binding.riveXmlNoAnim)
 
         val builderAnimatedContainer = binding.riveBuilderAnimatedContainer

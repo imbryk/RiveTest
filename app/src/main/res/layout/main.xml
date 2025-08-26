@@ -23,7 +23,9 @@
             <app.rive.runtime.kotlin.RiveAnimationView
                 android:id="@+id/rive_xml_animated"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent" />
+                android:layout_height="match_parent"
+                app:riveAutoBind="true"
+                app:riveResource="@raw/vm_update_test"/>
 
             <TextView
                 android:layout_width="wrap_content"
@@ -60,7 +62,9 @@
             <app.rive.runtime.kotlin.RiveAnimationView
                 android:id="@+id/rive_xml_no_anim"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"/>
+                android:layout_height="match_parent"
+                app:riveAutoBind="true"
+                app:riveResource="@raw/vm_update_test_no_anim"/>
 
             <TextView
                 android:layout_width="wrap_content"
